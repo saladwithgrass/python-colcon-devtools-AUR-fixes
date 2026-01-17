@@ -1,0 +1,11 @@
+diff -ura colcon-devtools-0.3.0/test/test_spell_check.py colcon-devtools-0.3.0.new/test/test_spell_check.py
+--- colcon-devtools-0.3.0/test/test_spell_check.py	2024-03-13 22:12:21.000000000 +0300
++++ colcon-devtools-0.3.0.new/test/test_spell_check.py	2026-01-17 14:03:22.509645523 +0300
+@@ -10,7 +10,6 @@
+ 
+ @pytest.fixture(scope='module')
+ def known_words():
+-    global spell_check_words_path
+     return spell_check_words_path.read_text().splitlines()
+ 
+ 

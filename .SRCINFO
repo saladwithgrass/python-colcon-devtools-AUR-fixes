@@ -9,8 +9,10 @@ pkgbase = python-colcon-devtools
 	makedepends = flake8
 	depends = python-colcon-core
 	source = https://github.com/colcon/colcon-devtools/archive/refs/tags/0.3.0.tar.gz
-	source = https://github.com/myint/scspell/archive/refs/tags/v2.2.tar.gz
+	source = colcon-devtools-0.3.0.patch
+	source = https://github.com/myint/scspell/archive/refs/tags/v2.3.tar.gz
 	sha256sums = 8363080c03e41c1fe4c884955e32a5dbc2be34269d838a97146042b3af91a53d
-	sha256sums = 04c6a795a9e0ef4571678eb9fc503bcf39106a975691336af778f31a01027082
+	sha256sums = 7d9545becf8f7055ce1c676a15144934f2d00db10132a31a396c9a8da18987a4
+	sha256sums = 76e783a70d61d0cac4edf953471902a85a9ca9f8991c2b52a08af10810d7e195
 
 pkgname = python-colcon-devtools
